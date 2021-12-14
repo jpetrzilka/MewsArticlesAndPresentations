@@ -24,11 +24,12 @@ Querying using LINQ is not only more convenient but also almost friction-free be
 ### Navigation properties
 When examining the query results there might be a need to explore the related entities. All you need to do is click the desired navigation property of the entity and all related data will be automatically loaded and displayed. No need for an additional query. 
 
-results editing
+![Navigation properties](NavigationProperty.gif)
 
 ### Results editing
 There is nothing more annoying than writing a lenghty `INSERT/UPDATE` statement just to add a single row or to edit a single value in a table. To save you the pain of doing so, linqpad allows you to switch to a grid view and make the necessary edits there.
 
+![Results editing](GridEditing.gif)
 
 ### Results export
 Once satisfied with query results, there is an option to export them to either Word, Excel, HTML. Another export option is using the bultin `Util.WriteCsv()` method to write the result data directly into a csv file.
