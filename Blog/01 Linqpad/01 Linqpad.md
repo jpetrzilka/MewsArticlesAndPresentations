@@ -1,6 +1,6 @@
 # Linqpad - the virtual scratchpad you never knew you wanted (until now)
 
-Many engineers keep a sratchpad on their desk to doodle ideas and concepts that can be eventually turned into a working piece of technology. 
+Many engineers keep a paper scratchpad on their desk to doodle ideas and concepts that can be eventually turned into a working piece of technology. But there is also a benefit in keeping a virtual scratchpad as well - and linqpad is just the right tool for the job.
 
 There are two main ways to leverage linqpad:
 - scripting in your favourite language (C#/F#/VB.NET)
@@ -10,8 +10,22 @@ Let's look at each one in more detail.
 
 ## Scripting with linqpad
 
-It's all about the `Dump()`
+Once you start using linqpad, gone are the days when you had to tediously set up yet another console project when you wanted to quickly whip up a simple CLI-based tool (Yes, since csharp 9 you can use [Top-level statements](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/top-level-statements) for the same reason, but it lacks many of the possibilities offered by linqpad).
 
+link libraries
+add nugets
+paste result into VS
+Dump
+call scripts from cli
+
+3 modes
+expression
+statements
+program
+
+> It's all about the `Dump()`
+
+The single most powerful feature of linqpad is the `Dump()` extension method that you can call on any object. It will analyze the object graph and use its fine tuned heuristics to present the object's data in the most efficient way possible. It can also render bitmaps, xml data, and even WPF and Winforms controls!
 
 ## Data analytics with linqpad
 
@@ -36,24 +50,26 @@ Once satisfied with query results, there is an option to export them to either W
 
 ## Other handy not-so-known features
 
-password input
+There is a myriad of smaller built-in features of linqpad that you probably won't use every time, but
 
-reading from stdin
+### password input
 
-Progressbar
+### reading from stdin
 
-csv exports
+### Progressbar
 
-Rendering WPF and winforms controls
+### csv exports
 
-Charting
+### Rendering WPF and winforms controls
+
+### Charting
+It is possible to 
 
 ## Final thoughts
 
 After learning about all the possibilies how to utilize linqpad (doodling/scripting/data analysis), you'll be surprised how quickly it will become an essential sidekick, having your back every day of your programming journey.
 
-At the time of writing this article, Christmas is just around the corner. So in the words of the immortal Mariah Carey, all you want for Christmas is a linqpad license. I'm sure that Santa or your IT department will provide you with one.
-
 ## Resources
 - [Official site](https://www.linqpad.net/)
 - Summary of less known linqpad features on [StackOverflow](https://stackoverflow.com/questions/3555317/linqpad-extension-methods) by the author
+- Linqpad on [twitter](https://twitter.com/linqpad)
