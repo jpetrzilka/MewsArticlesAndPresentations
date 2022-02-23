@@ -52,18 +52,35 @@ Once satisfied with query results, there is an option to export them to either W
 
 There is a myriad of smaller built-in features of linqpad that you probably won't use every time, but
 
-### password input
+### Password input
 
-### reading from stdin
+For obvious security reasons, storing passwords in code is a bad idea. But by using the the `Util.GetPassword()` method, passwords can be entered in a safe manner.
+![Safe password entry](PasswordInput.gif)
 
 ### Progressbar
 
-### csv exports
+Query execution progress can be displayed in the Linqpad's progress bar or for each execution step in the results pane.
+![Progress bars](ProgressBar.gif)
 
-### Rendering WPF and winforms controls
+### CSV exports
+
+The query results can be easily exported in CSV format either by `Util.ToCsvString()` or `Util.WriteCsv()` method.
+![CSV export](CsvExport.png)
 
 ### Charting
-It is possible to 
+
+It is possible to visually represent the query data via builtin charting. Just call the `Util.Chart()` method.
+![Charting](Charting.png)
+
+### Diffing
+
+Comparing data in two objects (to any depth) can be achieved using the `Util.Dif()` method.
+![Diffing](Diffing.png)
+
+### Caching between runs
+
+To avoid running expensive queries multiple times, the result can be cached between query runs using the `Util.Cache()` method.
+![Caching](Caching.gif)
 
 ## Final thoughts
 
