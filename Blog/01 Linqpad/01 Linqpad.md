@@ -12,20 +12,32 @@ Let's look at each one in more detail.
 
 Once you start using linqpad, gone are the days when you had to tediously set up yet another console project when you wanted to quickly whip up a simple CLI-based tool (Yes, since csharp 9 you can use [Top-level statements](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/top-level-statements) for the same reason, but it lacks many of the possibilities offered by linqpad).
 
-link libraries
-add nugets
-paste result into VS
-Dump
-call scripts from cli
+Depending on the desired use case linqpad script can be run in 3 different modes modes:
+- **Expression**
+  - The script can contain only a single expression.
+  - No need to add `;` at the end and `Dump()` is called automatically on the expression result. 
+  - Great for quick DB queries, generating guids and other single line shenanigans.
+- **Statements**
+  - The script can contain multiple expressions.
+  - `Dump()` has to be called explicitely to display expression result. 
+- **Program**
+  - The script will contain a `Main()` method serving as an entry point (Think of this mode as a `Program.cs` class equivalent.). 
+  - Other methods, classes, structs and records can be defined in the script in this mode.
+  - `Dump()` has to be called explicitely to display expression result. 
 
-3 modes
-expression
-statements
-program
+Linqpad also comes in with a built-in nuget package manager to leverage any package from the amazing .NET ecosystem and integrated VS-style debugger (that one is available only in the paid version though).
 
-> It's all about the `Dump()`
+Once your idea becomes polished enough, you can simply copy-paste the code into your existing project in your main IDE (e.g. VS or Rider) or save it to a `.linq` file and share it with your colleagues. The file can be then run via linqpad or run as a process in your favourite shell via the `lprun` command (You can access `STDIN`, `STDOUT` and command arguments in your linqpad script the same way you would in a typical .NET console application). It's as simple as this:
+
+```
+data.csv > lprun myquery.linq" CustomArg1 CustomArg2 > output.txt
+```
+
+### It's all about the `Dump()`
 
 The single most powerful feature of linqpad is the `Dump()` extension method that you can call on any object. It will analyze the object graph and use its fine tuned heuristics to present the object's data in the most efficient way possible. It can also render bitmaps, xml data, and even WPF and Winforms controls!
+
+
 
 ## Data analytics with linqpad
 
