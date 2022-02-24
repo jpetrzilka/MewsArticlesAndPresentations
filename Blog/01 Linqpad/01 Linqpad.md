@@ -30,7 +30,7 @@ Linqpad also comes in with a built-in nuget package manager to leverage any pack
 Once your idea becomes polished enough, you can simply copy-paste the code into your existing project in your main IDE (e.g. VS or Rider) or save it to a `.linq` file and share it with your colleagues. The file can be then run via linqpad or run as a process in your favourite shell via the `lprun` command (You can access `STDIN`, `STDOUT` and command arguments in your linqpad script the same way you would in a typical .NET console application). It's as simple as this:
 
 ```
-data.csv > lprun myquery.linq" CustomArg1 CustomArg2 > output.txt
+data.csv > lprun myquery.linq CustomArg1 CustomArg2 > output.txt
 ```
 
 ### It's all about the `Dump()`
@@ -45,7 +45,7 @@ Typical DB workflow with linqpad starts with adding a new DB connection. Based o
 
 There is a myriad of other officially supported DB drivers (Oracle, PostgreSQL, mysql, MariaDB, Azure table storage, MongoDB, SAP HANA and more). This makes linqpad a mighty tool when working with a database with an unfamiliar query syntax. For me, it's a life saver when I'm forced to work with oracle databases.
 
-Querying using LINQ is not only more convenient but also almost friction-free because of a rock-solid intellisense thanks to the typed data condtext. Most SQL IDEs offer at least some sort of intellisense, but it pales in comparison to the linqpad one.
+Querying using LINQ is not only more convenient but also almost friction-free because of a rock-solid intellisense thanks to the typed data context. Most SQL IDEs offer at least some sort of intellisense, but it pales in comparison to the linqpad one.
 
 ### Navigation properties
 When examining the query results there might be a need to explore the related entities. All you need to do is click the desired navigation property of the entity and all related data will be automatically loaded and displayed. No need for an additional query. 
@@ -67,31 +67,43 @@ There is a myriad of smaller built-in features of linqpad that you probably won'
 ### Password input
 
 For obvious security reasons, storing passwords in code is a bad idea. But by using the the `Util.GetPassword()` method, passwords can be entered in a safe manner.
+
 ![Safe password entry](PasswordInput.gif)
+
+### Interactive regex evaluator
+
+Writing and debugging complex regular expressions is always a pain. Linqpad comes in with a handy tool to ease this tedious task. And if your memory is as weak as the author's, you will definitely appreciate the built-in regex reference and a cookbook with the most commonly used regexes.
+
+![Interactive regex evaluator](InteractiveRegex.png)
 
 ### Progressbar
 
 Query execution progress can be displayed in the Linqpad's progress bar or for each execution step in the results pane.
+
 ![Progress bars](ProgressBar.gif)
 
 ### CSV exports
 
 The query results can be easily exported in CSV format either by `Util.ToCsvString()` or `Util.WriteCsv()` method.
+
 ![CSV export](CsvExport.png)
 
 ### Charting
 
 It is possible to visually represent the query data via builtin charting. Just call the `Util.Chart()` method.
+
 ![Charting](Charting.png)
 
 ### Diffing
 
 Comparing data in two objects (to any depth) can be achieved using the `Util.Dif()` method.
+
 ![Diffing](Diffing.png)
 
 ### Caching between runs
 
 To avoid running expensive queries multiple times, the result can be cached between query runs using the `Util.Cache()` method.
+
 ![Caching](Caching.gif)
 
 ## Final thoughts
